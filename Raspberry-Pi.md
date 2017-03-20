@@ -9,4 +9,4 @@ Please refer to [this](https://www.modmypi.com/blog/how-to-set-up-the-ralink-rt5
 
 - Connect to your Wifi network (Refer to [this](https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md) manual to do that from the CLI)
 - Clone the repository  
-- TBC
+- We recommend to install pandas using the apt-get package: `sudo apt-get install python-pandas`
